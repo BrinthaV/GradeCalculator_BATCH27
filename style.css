@@ -1,0 +1,32 @@
+
+.btn-pulsing {
+  animation: pulse 2s infinite;
+}
+
+@keyframes pulse {
+  0% {
+    transform: scale(1);
+  }
+
+  50% {
+    transform: scale(1.1);
+  }
+
+  100% {
+    transform: scale(1);
+  }
+}
+
+.btn-zoom:hover
+{
+  background-color: white;
+}
+
+#clrResultBtn
+{
+  display: none;
+  margin: 20px;
+  background-color: black;
+  color: white;
+  
+}
